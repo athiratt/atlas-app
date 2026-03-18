@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/atlas-app/sw.js', { scope: '/atlas-app/' })})}

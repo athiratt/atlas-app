@@ -1,0 +1,1372 @@
+{
+  "Foundations": {
+    "desc": "Build the base",
+    "color": "#6C5CE7",
+    "icon": "⬡",
+    "disciplines": {
+      "Data platform & pipelines": [
+        "Batch vs streaming architecture",
+        "Lambda vs Kappa architecture",
+        "Medallion architecture (bronze/silver/gold)",
+        "ETL vs ELT patterns",
+        "Change data capture (CDC)",
+        "Data orchestration fundamentals",
+        "Airflow vs Dagster vs Prefect",
+        "Data ingestion patterns",
+        "Stream processing fundamentals",
+        "Kafka vs Flink vs Spark Streaming",
+        "Star & snowflake schema design",
+        "Data vault modeling",
+        "Slowly changing dimensions (SCD types)",
+        "Data partitioning & sharding",
+        "Data compression & storage optimization",
+        "Multi-tenant data architecture",
+        "Hybrid & multi-cloud data strategy",
+        "Data lake / lakehouse architecture",
+        "Data mesh (domain ownership, federated governance)",
+        "Data fabric",
+        "Data contracts (producer-consumer SLAs)",
+        "Data products (data-as-a-product mindset)",
+        "Open table formats (Iceberg, Delta Lake, Hudi)",
+        "EAI (Extract-AI-Integrate) pipelines",
+        "Unstructured data engineering (video/audio/PDF)"
+      ],
+      "Data architecture": [
+        "Reference architecture patterns",
+        "Event-driven architecture",
+        "Microservices for data",
+        "API-first data architecture",
+        "Data virtualization",
+        "Polyglot persistence",
+        "CQRS (command query responsibility segregation)",
+        "Architecture decision frameworks",
+        "Migration & modernization patterns",
+        "Cost modeling for architecture decisions",
+        "Architecture governance",
+        "Technology radar & evaluation"
+      ],
+      "Data modeling": [
+        "Conceptual / logical / physical modeling",
+        "Entity-relationship modeling",
+        "Dimensional modeling (Kimball)",
+        "Data vault modeling (Linstedt)",
+        "Semantic data modeling",
+        "Alternative modeling patterns (activity schema, OBT, document)",
+        "Graph & time-series data modeling",
+        "Data model testing, versioning & governance"
+      ],
+      "Data management & quality": [
+        "Data governance frameworks (DAMA-DMBOK)",
+        "Data quality dimensions & measurement",
+        "Data quality rules & automation",
+        "Metadata strategy (business/technical/operational)",
+        "Metadata tooling & automation",
+        "Master data management",
+        "Data ownership vs custodianship",
+        "Data lineage & impact analysis",
+        "Data catalog & business glossary",
+        "Data stewardship & governance operations"
+      ],
+      "ML/AI infrastructure": [
+        "AI/ML platform design",
+        "AI architecture patterns",
+        "Feature store design & implementation",
+        "Numerical & categorical feature engineering",
+        "Text & NLP features",
+        "Time & geospatial features",
+        "Auto feature engineering",
+        "AutoML platforms (H2O, Auto-sklearn, FLAML)",
+        "Metric store design",
+        "Semantic layer (dbt Semantic Layer, Cube, MetricFlow)",
+        "Vector store selection & design",
+        "Model registry & versioning",
+        "Experiment tracking (MLflow, W&B, Neptune)",
+        "Model monitoring & drift detection",
+        "AI/ML cost management (FinOps for AI)",
+        "Synthetic data generation",
+        "Feature distribution monitoring (train vs serve)",
+        "Outcome data observability",
+        "Digital provenance & data authenticity"
+      ],
+      "Database design": [
+        "RDBMS fundamentals (PostgreSQL, MySQL)",
+        "Columnar databases (ClickHouse, DuckDB, Redshift)",
+        "Document stores (MongoDB, Firestore)",
+        "Key-value stores (Redis, DynamoDB)",
+        "Graph databases (Neo4j, Neptune)",
+        "Vector databases (Pinecone, Weaviate, pgvector)",
+        "Time-series databases (TimescaleDB, InfluxDB)",
+        "Search engines (Elasticsearch, OpenSearch)",
+        "NewSQL (CockroachDB, TiDB)",
+        "Database indexing strategies",
+        "Query optimization",
+        "Connection pooling & management",
+        "Replication & failover",
+        "Backup & disaster recovery"
+      ],
+      "Engineering & ops": [
+        "Software engineering fundamentals",
+        "Creational & structural patterns",
+        "Behavioral & architectural patterns",
+        "Clean architecture & domain-driven design",
+        "REST API design",
+        "GraphQL vs gRPC decision framework",
+        "Authentication & authorization (OAuth2, JWT, RBAC)",
+        "Message queues (RabbitMQ, SQS, Redis Streams)",
+        "Caching strategies (Redis, CDN, application-level)",
+        "MLOps & DataOps",
+        "Containerization (Docker, Kubernetes)",
+        "Cloud architecture patterns",
+        "Cloud provider selection strategy",
+        "Edge computing & on-device AI",
+        "FinOps & cloud cost optimization",
+        "Hardware engineering fundamentals",
+        "Load balancing & rate limiting",
+        "Observability (logging, tracing, metrics, data observability)",
+        "DevOps, CI/CD & infrastructure automation",
+        "Security, IAM & networking fundamentals"
+      ],
+      "Data engineering pipelines": [
+        "dbt (build, test, document)",
+        "Great Expectations / Soda for data testing",
+        "Data contract enforcement tools",
+        "Schema evolution management",
+        "Backfill strategies",
+        "Idempotent pipeline design",
+        "Exactly-once vs at-least-once processing"
+      ],
+      "MIS & business intelligence": [
+        "Management information systems",
+        "BI & reporting architecture",
+        "Dashboard design principles",
+        "Business metrics design & taxonomy",
+        "Threshold setting & alerting",
+        "Metric monitoring & optimization",
+        "KPI frameworks",
+        "Anomaly detection on metrics",
+        "Data storytelling & visualization design",
+        "Self-service analytics",
+        "Semantic search / natural language BI",
+        "Data visualization chart selection",
+        "Cognitive load in data viz"
+      ],
+      "Data privacy engineering": [
+        "PII detection & classification",
+        "Data masking & tokenization",
+        "Anonymization (k-anonymity, l-diversity, t-closeness)",
+        "Consent management platforms",
+        "DSAR automation",
+        "Right to erasure implementation",
+        "Privacy by design patterns"
+      ]
+    }
+  },
+  "Sense": {
+    "desc": "Understand what is happening",
+    "color": "#00B894",
+    "icon": "◎",
+    "disciplines": {
+      "Statistical modeling": [
+        "Descriptive statistics & EDA",
+        "Probability distributions",
+        "Bayesian methods & inference",
+        "Survival analysis",
+        "Hypothesis testing & experimental design foundations"
+      ],
+      "Time series analysis": [
+        "Stationarity & differencing",
+        "Autocorrelation & partial autocorrelation",
+        "VAR / VECM (multivariate)",
+        "GARCH (volatility modeling)",
+        "Dynamic time warping",
+        "Fourier & wavelet analysis",
+        "Structural breaks & change-point detection",
+        "Time series cross-validation",
+        "Hierarchical time series (reconciliation)",
+        "Neural time series (N-BEATS, TFT, TimeGPT)",
+        "Forecasting at scale (many series)",
+        "Classical time series (ARIMA, SARIMA, exponential smoothing)",
+        "Structural time series (state space, Prophet, decomposition)"
+      ],
+      "Panel data modeling": [
+        "Pooled OLS vs fixed vs random effects",
+        "Dynamic panels (Arellano-Bond, Blundell-Bond)",
+        "Clustered standard errors",
+        "Multilevel / hierarchical linear models",
+        "Fixed vs random effects (Hausman, within/between estimator)",
+        "Panel diagnostics (unit roots, cointegration, cross-sectional dependence)"
+      ],
+      "GLM & extensions": [
+        "GAM (generalized additive models)",
+        "GLMM (mixed effects)",
+        "Elastic net / penalized GLM",
+        "GLM for insurance pricing",
+        "GLM for credit scoring",
+        "GLM fundamentals (link functions, families, diagnostics)",
+        "GLM extensions (overdispersion, zero-inflation, hurdle)"
+      ],
+      "Network & spatial intelligence": [
+        "Community detection (Louvain, label propagation, spectral)",
+        "Influence propagation models",
+        "Fraud ring detection via graph",
+        "Social network analysis",
+        "Graph fundamentals (representations, centrality, traversal)",
+        "Graph ML (link prediction, embeddings, GNNs)",
+        "Network types (bipartite, temporal, knowledge graphs)"
+      ],
+      "Geo-location analytics": [
+        "Geocoding & reverse geocoding",
+        "Spatial joins & nearest neighbor",
+        "Isochrone analysis (drive time / walk time)",
+        "Catchment area modeling",
+        "Site selection & trade area analysis",
+        "Heatmaps & kernel density estimation",
+        "Movement & trajectory analytics",
+        "Point-of-interest enrichment",
+        "Spatial regression (GWR)",
+        "Spatial autocorrelation (Moran's I)",
+        "Spatial data fundamentals (types, indexing, operations)"
+      ],
+      "Behavioral analytics": [
+        "Choice-based conjoint & MaxDiff",
+        "Conjoint estimation & market simulation",
+        "Hierarchical Bayes estimation",
+        "Latent class analysis",
+        "Willingness-to-pay estimation",
+        "Market simulation from conjoint",
+        "Attribute importance & utility scores",
+        "Experimental design (D-optimal, balanced overlap)",
+        "Choice modeling (discrete choice)",
+        "Segmentation methods (RFM, behavioral, value, needs)",
+        "Behavioral analytics toolkit (cohort, funnel, journey)"
+      ],
+      "Quantile regression & advanced": [
+        "Quantile regression fundamentals",
+        "Conditional quantile estimation",
+        "Quantile regression for heterogeneous effects"
+      ],
+      "Other analytical methods": [
+        "Anomaly detection methods",
+        "Text analytics / NLP for insights",
+        "Image & video analytics (non-DL)",
+        "Survey design & analysis",
+        "Sampling methodology",
+        "Causal discovery (DAG learning)"
+      ]
+    }
+  },
+  "Decide": {
+    "desc": "Measure & prove what works",
+    "color": "#FDCB6E",
+    "icon": "⚖",
+    "disciplines": {
+      "Experimentation": [
+        "Experiment design fundamentals",
+        "Randomization unit selection (user, session, cluster)",
+        "Sample size calculation & statistical power",
+        "Minimum detectable effect (MDE)",
+        "Multiple testing correction (Bonferroni, FDR)",
+        "Sequential testing & always-valid p-values",
+        "CUPED (variance reduction)",
+        "Stratified randomization",
+        "Interference & network effects in experiments",
+        "Instrumentation & event logging",
+        "Experiment analysis pipelines",
+        "Peeking problem & stopping rules",
+        "Novelty & primacy effects",
+        "Experiment culture & decision frameworks",
+        "Multi-armed bandits (epsilon-greedy, UCB, Thompson)",
+        "Geo-experiments / geo-lift testing",
+        "Switchback experiments",
+        "Bayesian optimization for experiments",
+        "Universal control groups",
+        "Bayesian experimentation (Bayesian A/B, sequential, stopping)",
+        "Experiment instrumentation (logging, guardrails, pipelines)"
+      ],
+      "Causal inference": [
+        "Potential outcomes framework (Rubin)",
+        "Structural causal models (Pearl, do-calculus)",
+        "Propensity score matching",
+        "Inverse probability weighting (IPW)",
+        "Doubly robust estimation",
+        "Double/debiased machine learning (DML)",
+        "Difference-in-differences",
+        "Regression discontinuity",
+        "Instrumental variables (2SLS, weak instruments)",
+        "Synthetic control methods",
+        "Natural & quasi-experiments (natural experiments, event studies, bunching)",
+        "ML for causal inference (DML, causal forests, heterogeneous effects)",
+        "Advanced causal techniques (mediation, bounds, sensitivity)",
+        "Incrementality & indirect contribution testing"
+      ],
+      "Marketing mix modeling (MMM)": [
+        "Adstock concept & geometric decay",
+        "Weibull & delayed adstock (advanced shapes)",
+        "Saturation curves (Hill, logistic, Michaelis-Menten)",
+        "Bayesian MMM (PyMC-Marketing, LightweightMMM, Meridian)",
+        "Frequentist MMM (multiplicative log-log)",
+        "Prior elicitation & calibration",
+        "Channel decomposition & contribution",
+        "Spend optimization & budget allocation",
+        "ROAS & mROAS calculation",
+        "Base vs incremental decomposition",
+        "Trend & seasonality controls",
+        "Macroeconomic & competitive controls",
+        "Organic vs paid decomposition",
+        "Cross-channel interaction effects",
+        "MMM validation (in-sample, out-of-sample, lift test calibration)",
+        "MMM vs MTA reconciliation",
+        "Scenario planning & simulation",
+        "Reporting & stakeholder communication",
+        "Data requirements & preprocessing",
+        "MMM refresh cadence & governance",
+        "Open-source MMM tools (Robyn, PyMC-Marketing, Meridian, Orbit)"
+      ],
+      "Multi-touch attribution (MTA)": [
+        "Rule-based models (first, last, linear, position, time-decay)",
+        "Data-driven MTA (Shapley, Markov, logistic regression)",
+        "Path analysis & conversion paths",
+        "Lookback windows & their impact",
+        "Impression vs click attribution",
+        "View-through attribution",
+        "Cross-device stitching",
+        "Probabilistic vs deterministic matching",
+        "Cookie deprecation impact",
+        "Privacy-safe attribution (aggregated, differential privacy)",
+        "Walled garden measurement (Meta, Google, TikTok)",
+        "SKAdNetwork / Privacy Sandbox",
+        "Self-attributing networks (SANs)",
+        "Incrementality-calibrated MTA",
+        "Fractional attribution",
+        "Attribution data infrastructure",
+        "Real-time vs batch attribution"
+      ],
+      "ID resolution & cross-device": [
+        "Deterministic matching (login, email, phone)",
+        "Probabilistic matching (fingerprint, IP, behavioral)",
+        "Identity graphs (construction, maintenance, decay)",
+        "Entity resolution algorithms",
+        "Household-level identity",
+        "Cross-device graph providers (LiveRamp, UID 2.0)",
+        "First-party data strategy for identity",
+        "Server-side tracking",
+        "Consent-based identity",
+        "Clean room identity matching",
+        "Identity resolution at scale",
+        "Identity graph quality metrics"
+      ],
+      "Unified measurement": [
+        "Triangulation methodology (MMM + MTA + experiments)",
+        "Measurement operating model",
+        "Measurement maturity assessment",
+        "Always-on vs campaign measurement",
+        "Privacy-safe measurement (clean rooms, differential privacy)"
+      ]
+    }
+  },
+  "Acquire": {
+    "desc": "Get customers & revenue",
+    "color": "#E17055",
+    "icon": "↗",
+    "disciplines": {
+      "Digital growth": [
+        "Keyword research & clustering",
+        "Local SEO & international SEO",
+        "SEM (search engine marketing)",
+        "SEO strategy (technical, on-page, SERP features)",
+        "Content & SEO strategy integration",
+        "Paid media & performance marketing fundamentals",
+        "Generative engine optimization (GEO) & audit"
+      ],
+      "Media planning & buying": [
+        "Cross-channel budget allocation",
+        "Competitive spend analysis",
+        "Share of voice analytics",
+        "Media mix planning & flighting strategy",
+        "Reach, frequency & GRP/TRP planning",
+        "Seasonality, dayparting & scheduling optimization"
+      ],
+      "Programmatic & ad tech": [
+        "Audience targeting (1P/2P/3P data)",
+        "Ad tech architecture (DSP, SSP, DMP, CDP)",
+        "RTB & bid optimization",
+        "Post-cookie targeting (contextual, cohort-based)",
+        "Emerging channels (retail media, CTV)",
+        "Viewability, verification & brand safety"
+      ],
+      "Creative analytics & AI": [
+        "Creative performance metrics (CTR, VTR, hook rate)",
+        "A/B & multivariate testing for creatives",
+        "Creative element decomposition",
+        "Creative-level attribution",
+        "Creative × audience interaction effects",
+        "Creative sequencing optimization",
+        "Dynamic creative optimization (DCO)",
+        "Ethical considerations (deepfakes, IP, disclosure)",
+        "Creative fatigue & wear-out management",
+        "Creative pre-testing & attention measurement",
+        "Creative scoring & performance prediction",
+        "AI creative generation (copy, image, video)"
+      ],
+      "Campaign analytics & optimization": [
+        "Campaign performance analytics",
+        "Landing page optimization",
+        "Conversion rate optimization",
+        "Campaign post-mortem frameworks",
+        "CAC & channel economics modeling"
+      ],
+      "Sales & channel intelligence": [
+        "Sales analytics & pipeline forecasting",
+        "Channel & partner performance analytics",
+        "Win/loss analysis & scorecard design"
+      ],
+      "Pricing & optimization": [
+        "Pricing analytics & modeling",
+        "Price elasticity estimation",
+        "Dynamic pricing & yield management",
+        "Revenue & promotion optimization"
+      ],
+      "Marketplace & platform growth": [
+        "Two-sided network effects",
+        "Referral & viral loop modeling",
+        "Marketplace analytics & liquidity metrics"
+      ]
+    }
+  },
+  "Transact": {
+    "desc": "Process & optimize transactions",
+    "color": "#D63031",
+    "icon": "⇄",
+    "disciplines": {
+      "Payment optimization": [
+        "Payment funnel analytics (initiation → authorization → settlement)",
+        "Decline taxonomy (hard vs soft, issuer vs network vs gateway)",
+        "Smart retry logic (timing, BIN-level rules)",
+        "Payment routing optimization",
+        "Authorization rate optimization",
+        "Chargeback analytics & prevention",
+        "PSP performance benchmarking",
+        "Checkout funnel analytics",
+        "Payment method mix analysis",
+        "Subscription billing optimization (dunning, proration)",
+        "Payment cost optimization (interchange, FX, routing)",
+        "Tokenization & 3DS optimization"
+      ],
+      "E-wallet & super-app analytics": [
+        "E-wallet activation funnel",
+        "P2P transfer network analysis",
+        "In-app marketplace analytics",
+        "Super-app cross-service analytics",
+        "SEA-specific: GrabPay, OVO, Dana, GCash, ShopeePay",
+        "E-wallet service analytics (bills, QR, top-up)"
+      ],
+      "Fintech & digital finance": [
+        "Digital lending lifecycle",
+        "BNPL underwriting & approval",
+        "BNPL usage, repayment & default analytics",
+        "Digital bank unit economics",
+        "Embedded finance analytics",
+        "Open banking / API monetization",
+        "Alternative underwriting (thin-file, cash flow, agent networks)",
+        "Micro-merchant & financial inclusion analytics"
+      ],
+      "Retail & ecommerce analytics": [
+        "Basket analysis & association rules",
+        "RFM segmentation (retail)",
+        "Search & browse behavior",
+        "Category management & assortment optimization",
+        "Merchandising & in-store analytics",
+        "Omnichannel analytics & cart abandonment",
+        "Inventory, fulfillment & demand forecasting"
+      ]
+    }
+  },
+  "Engage": {
+    "desc": "Retain & grow relationships",
+    "color": "#E84393",
+    "icon": "♡",
+    "disciplines": {
+      "CRM & lifecycle management": [
+        "Customer 360 / single customer view",
+        "Customer segmentation frameworks",
+        "Lifecycle stage definition & transition modeling",
+        "Onboarding analytics & activation funnels",
+        "Dormancy detection & reactivation",
+        "Churn prediction & drivers analysis",
+        "Churn intervention design",
+        "Win-back campaign analytics",
+        "Upsell/cross-sell propensity",
+        "Contact strategy optimization",
+        "CRM platform analytics (Salesforce, HubSpot, Braze)",
+        "CRM strategy, architecture & operations",
+        "Customer health & engagement scoring",
+        "LTV modeling & customer value management",
+        "VoC analytics (NPS, CSAT, CES, sentiment)"
+      ],
+      "Campaign management": [
+        "Campaign strategy & ops",
+        "Audience building & personalization engines",
+        "Next-best-action & real-time decisioning",
+        "Offer management & permission strategy"
+      ],
+      "Recommendation systems": [
+        "Matrix factorization (SVD, ALS, NMF)",
+        "Deep learning recommenders (Wide & Deep, DeepFM, two-tower)",
+        "Contextual bandits for recommendations",
+        "Session-based recommendation",
+        "Sequential recommendation",
+        "Knowledge graph recommendations",
+        "Hybrid recommender architectures",
+        "Business rules & boosting/burying",
+        "Real-time recommendation serving",
+        "A/B testing recommendations",
+        "Offline evaluation (precision@k, NDCG, MAP)",
+        "Feedback loops & popularity bias",
+        "Multi-objective recommendation",
+        "Collaborative & content-based filtering",
+        "Cold start & diversity in recommendations"
+      ],
+      "Share of wallet": [
+        "Transaction-level wallet estimation",
+        "Survey-based wallet estimation",
+        "Statistical wallet models (Dirichlet, BG/NBD)",
+        "Wallet share by category/product",
+        "Competitive wallet shift attribution",
+        "Wallet monitoring dashboards & alerts",
+        "Wallet recovery playbooks & intervention triggers"
+      ],
+      "Matching & discovery": [
+        "Personalization engines (architecture)",
+        "Search, matching & ranking algorithms"
+      ],
+      "Loyalty programs": [
+        "Coalition loyalty analytics",
+        "Partner network analytics",
+        "Points economy & earn/burn design",
+        "Tier management & loyalty program ROI",
+        "Loyalty fraud & points liability management"
+      ],
+      "Conversational AI & service analytics": [
+        "Intent classification & entity extraction",
+        "Handoff to human design",
+        "Contact center metrics (FCR, AHT, deflection)",
+        "Service quality analytics (CSAT, QA scoring)",
+        "Contact center workforce optimization",
+        "Agent assist (real-time suggestions)",
+        "Knowledge base optimization",
+        "Escalation path analytics",
+        "Dialog management & conversation flow"
+      ],
+      "Telco analytics": [
+        "Churn prediction & management (telco)",
+        "Usage & behavioral analytics",
+        "Cell tower placement optimization",
+        "CDR (call detail record) analysis",
+        "OTT cannibalization measurement",
+        "Telco revenue analytics (ARPU, bundle, plan optimization)",
+        "SIM & subscriber lifecycle analytics",
+        "Network & roaming analytics"
+      ]
+    }
+  },
+  "Protect": {
+    "desc": "De-risk the business",
+    "color": "#C0392B",
+    "icon": "⛨",
+    "disciplines": {
+      "Credit risk modeling": [
+        "WoE & IV feature engineering",
+        "Scorecard design & fine/coarse classing",
+        "Reject inference",
+        "PSI & CSI monitoring",
+        "Gini / KS / AUC metrics",
+        "Champion-challenger frameworks",
+        "Through-the-cycle vs point-in-time models",
+        "Rating scale design (PD master scale)",
+        "Lifetime PD term structures",
+        "Macroeconomic scenario modeling for credit",
+        "Model documentation (SR 11-7, MAS guidelines)",
+        "Model validation independent review",
+        "Stress testing for credit portfolios",
+        "Application & behavioral scoring",
+        "PD/LGD/EAD & IFRS 9 ECL framework",
+        "Portfolio analytics (vintage, roll rate, concentration)"
+      ],
+      "Collections & recovery": [
+        "Collection scorecard design",
+        "Collector workload optimization",
+        "Promise-to-pay prediction",
+        "Payment arrangement optimization",
+        "Early vs late stage strategy",
+        "Outsource agency allocation",
+        "Rehabilitation & restructuring models",
+        "Cost-to-collect optimization",
+        "Regulatory compliance (MAS, OJK, FDCPA)",
+        "Right-party contact & outreach optimization",
+        "Skip tracing & debt recovery tactics"
+      ],
+      "Alternative data & underwriting": [
+        "Feature engineering for credit",
+        "Alternative data & thin-file strategies",
+        "Alternative data sources (telco, social, open banking)"
+      ],
+      "Fraud detection & prevention": [
+        "Transaction fraud (card-present, card-not-present)",
+        "First-party fraud / friendly fraud",
+        "Identity fraud (synthetic, application, ATO)",
+        "Merchant & promo fraud (coupon abuse, return fraud)"
+      ],
+      "Fraud ML techniques": [
+        "Real-time scoring & decisioning",
+        "Rule engines vs ML hybrid",
+        "Anomaly detection (isolation forest, autoencoders)",
+        "Graph-based fraud detection",
+        "Consortium data & shared signals",
+        "Feedback loop design (label delay problem)",
+        "False positive optimization",
+        "Explainability for fraud decisions",
+        "Device & behavioral signals (fingerprinting, biometrics, velocity)"
+      ],
+      "Financial crime & compliance": [
+        "Suspicious activity reporting",
+        "Regulatory model governance (MAS, OJK)",
+        "Screening (sanctions, PEP, KYC/KYB)",
+        "Trade surveillance & AML transaction monitoring"
+      ],
+      "Insurance analytics — life & health": [
+        "Life insurance product landscape",
+        "Unit-linked & investment-linked products",
+        "Health & critical illness products",
+        "Group & disability insurance",
+        "Singapore-specific (MediShield Life, ISP, CareShield, CPF Life)",
+        "Mortality modeling (life tables, Kaplan-Meier, Cox PH)",
+        "Surrender value optimization",
+        "Policyholder behavior modeling",
+        "Experience studies (mortality, morbidity, lapse)",
+        "Product profitability analysis",
+        "Agent/advisor productivity analytics",
+        "Lead scoring for insurance agents",
+        "Digital sales funnel analytics",
+        "Policy renewal optimization",
+        "Morbidity & lapse modeling",
+        "Embedded value & NBV analytics",
+        "Insurance personalization (segment-of-one, needs analysis)"
+      ],
+      "Insurance analytics — general (P&C)": [
+        "Motor, property, liability, marine, aviation products",
+        "Actuarial pricing (GLM frequency & severity, Tweedie)",
+        "Usage-based insurance (UBI)",
+        "Reserving (chain ladder, Bornhuetter-Ferguson, Mack)",
+        "Loss ratio & combined ratio decomposition",
+        "Rating factors (territorial, NCD, telematics)",
+        "Claims analytics (frequency, severity, large loss, triage)",
+        "Claims leakage & subrogation analytics",
+        "Catastrophe modeling & reinsurance optimization"
+      ],
+      "Cross-cutting insurance analytics": [
+        "Cross-sell/upsell models (life → health → motor)",
+        "Channel analytics (direct, agency, bancassurance, broker)",
+        "Commission analytics & optimization",
+        "Insurance fraud detection (claims, application, staged)",
+        "Fraud network analysis (insurance)",
+        "Insurance customer analytics (LTV, segmentation, NPS)"
+      ],
+      "InsurTech & emerging models": [
+        "Embedded insurance (API-triggered)",
+        "Microinsurance & on-demand insurance",
+        "Open insurance / API economy",
+        "IFRS 17 measurement models (BBA, VFA, PAA)",
+        "IFRS 17 CSM & risk adjustment",
+        "Parametric & climate risk insurance",
+        "AI in insurance (claims processing, underwriting, service)"
+      ],
+      "Banking — retail products & analytics": [
+        "Deposits & savings analytics (pricing, retention, runoff)",
+        "Mortgage analytics (origination, prepayment, refinance)",
+        "Personal & auto loan analytics",
+        "Card portfolio management & spend analytics",
+        "Interchange revenue optimization",
+        "Digital banking metrics (DAU, MAU, feature adoption)",
+        "Digital onboarding funnel analytics",
+        "Card lifecycle analytics (activation, attrition, rewards)"
+      ],
+      "Banking — commercial & SME": [
+        "SME lending lifecycle analytics",
+        "Cash flow-based lending models",
+        "Trade finance analytics (LC, guarantees)",
+        "Supply chain finance analytics",
+        "Working capital analytics",
+        "Merchant acquiring analytics",
+        "Industry & sector risk assessment",
+        "Relationship profitability & covenant monitoring"
+      ],
+      "Banking — wealth & private": [
+        "AUM analytics (inflows, outflows, market movement)",
+        "Client segmentation (mass affluent, HNW, UHNW)",
+        "Portfolio analytics (allocation, risk-return, Sharpe)",
+        "Client attrition & money-in-motion detection",
+        "Goal-based planning analytics",
+        "Investment product propensity",
+        "RM productivity & fee revenue analytics"
+      ],
+      "Banking — treasury, ALM & market risk": [
+        "Asset-liability management (ALM)",
+        "NII sensitivity & EVE",
+        "Liquidity ratios (LCR, NSFR)",
+        "Funds transfer pricing (FTP)",
+        "Interest rate risk in banking book (IRRBB)",
+        "Counterparty credit risk (CVA/DVA/FVA)",
+        "Stress testing & scenario analysis (treasury)",
+        "Market risk P&L attribution & VaR"
+      ],
+      "Banking — regulatory & capital": [
+        "Basel III/IV capital requirements",
+        "Capital allocation by business line",
+        "Regulatory reporting automation",
+        "Model risk management frameworks",
+        "Financial media networks (bank as ad platform)",
+        "Capital optimization (RWA, standardized vs IRB)",
+        "Regulatory capital planning (ICAAP, ILAAP, stress testing)"
+      ]
+    }
+  },
+  "Produce": {
+    "desc": "Make & deliver products",
+    "color": "#27AE60",
+    "icon": "⚙",
+    "disciplines": {
+      "Predictive maintenance": [
+        "Condition-based monitoring",
+        "Vibration & thermal analysis",
+        "Remaining useful life (RUL) prediction",
+        "Failure mode classification",
+        "Maintenance scheduling optimization",
+        "Spare parts inventory optimization",
+        "Preventive vs predictive vs prescriptive maintenance",
+        "Reliability engineering (FMEA, Weibull, bathtub curve)",
+        "Sensor data preprocessing"
+      ],
+      "Quality analytics": [
+        "Statistical process control (SPC)",
+        "Control charts (X-bar, R, p, c)",
+        "Process capability (Cp, Cpk)",
+        "Six Sigma & root cause analysis (DMAIC, 5 Whys, Ishikawa)",
+        "Measurement systems (acceptance sampling, Gage R&R, DOE)"
+      ],
+      "Production & operations analytics": [
+        "Production optimization (yield, OEE, scheduling)",
+        "IoT, digital twin & energy optimization"
+      ],
+      "Price & competitive monitoring": [
+        "Raw material price forecasting (LME, commodities)",
+        "Cost-plus vs market vs value-based pricing (manufacturing)",
+        "Competitive intelligence dashboards",
+        "Competitive price monitoring & indexing",
+        "Manufacturing pricing (cost-plus, surcharge, margin)"
+      ],
+      "Supply chain analytics": [
+        "Demand forecasting (statistical + ML)",
+        "Safety stock optimization",
+        "Logistics route optimization",
+        "Warehouse slotting & layout",
+        "Bill of materials analytics",
+        "Supplier analytics (risk scoring, lead time, procurement)",
+        "Capacity planning & constraint scheduling"
+      ]
+    }
+  },
+  "Scale": {
+    "desc": "Transform the organization",
+    "color": "#2980B9",
+    "icon": "△",
+    "disciplines": {
+      "Data strategy": [
+        "Use case prioritization & identification",
+        "ROI frameworks & value-at-stake estimation",
+        "Total cost of ownership modeling",
+        "Build vs buy decision framework",
+        "Vendor evaluation & RFP/RFI design",
+        "Technology stack selection",
+        "Data team org design (centralized, embedded, hub-and-spoke)",
+        "Role definition (AE vs DE vs MLE vs DS)",
+        "Hiring & talent strategy",
+        "Upskilling & training program design",
+        "Data council / steering committee design",
+        "Data & AI strategy design",
+        "Data culture, literacy & executive sponsorship",
+        "OKR design & QBR frameworks for data teams",
+        "AI maturity assessment & roadmapping"
+      ],
+      "Transformation & innovation": [
+        "Value realization & business case methodology",
+        "POC design & pilot-to-production scaling",
+        "Technical debt management",
+        "Innovation & transformation management",
+        "Process improvement & workflow automation",
+        "Change management & operating model design"
+      ],
+      "Consulting craft": [
+        "Problem structuring (MECE, issue trees)",
+        "Hypothesis-driven analysis",
+        "Structured communication (pyramid principle)",
+        "Executive presentation design",
+        "Discovery & diagnostic frameworks",
+        "Facilitation, stakeholder mapping & workshops",
+        "Maturity models, benchmarking & current-state assessment",
+        "Implementation planning & recommendation synthesis",
+        "Client & scope management",
+        "Engagement economics & deliverable design"
+      ],
+      "Data product management": [
+        "Product discovery & validation",
+        "Jobs-to-be-done framework",
+        "Product-market fit measurement (Sean Ellis test)",
+        "Product analytics (activation, retention, engagement)",
+        "Product metrics frameworks (HEART, AARRR, North Star)",
+        "Feature flagging & progressive rollout",
+        "Product instrumentation & event taxonomy",
+        "Data product packaging (SLA, documentation, versioning)",
+        "Product roadmapping & prioritization (RICE, ICE, MoSCoW)",
+        "Stakeholder alignment & PRD/BRD writing",
+        "PLG & pricing for data products",
+        "User research & story mapping",
+        "Product ops & API-as-product"
+      ],
+      "AI product management": [
+        "ML product lifecycle (data→train→deploy→monitor→retrain)",
+        "Defining success metrics for ML products",
+        "Managing model uncertainty in product UX",
+        "Human-in-the-loop product design",
+        "Feedback loop product architecture",
+        "AI product ethics & user trust",
+        "AI product evaluation (offline vs online metrics)",
+        "Prompt management as product feature",
+        "Cold start & data flywheel design"
+      ],
+      "Universal schema adapter design": [
+        "Canonical data model principles",
+        "Multi-tenant schema design",
+        "Universal input adapter architecture",
+        "File format parsers (CSV, JSON, XML, Parquet, Excel, PDF)",
+        "API & database connectors",
+        "Schema inference from sample data",
+        "Data profiling on ingest",
+        "AI agent for schema mapping (LLM-based column mapping)",
+        "Embedding-based column similarity",
+        "Statistical & value-based type inference",
+        "Confidence scoring per mapping",
+        "Human-in-the-loop review UI",
+        "Self-service onboarding flow",
+        "Schema design (EAV, JSON Schema, Avro, ontology)",
+        "Schema versioning, registry & drift detection",
+        "Learning from corrections & template library"
+      ]
+    }
+  },
+  "Intelligence": {
+    "desc": "AI/ML techniques & methods",
+    "color": "#16A085",
+    "icon": "◆",
+    "disciplines": {
+      "Classical ML": [
+        "Linear & logistic regression",
+        "Decision trees (splitting, pruning)",
+        "Gradient boosted trees (XGBoost, LightGBM, CatBoost)",
+        "K-means & hierarchical clustering",
+        "Imbalanced learning (SMOTE, cost-sensitive)",
+        "Missing data handling (imputation)",
+        "Outlier detection methods",
+        "Feature selection (recursive, L1, mutual information)",
+        "Pipeline design (sklearn pipelines)",
+        "Tree ensembles (random forest, bagging)",
+        "SVM & k-NN (instance-based methods)",
+        "DBSCAN, GMM & density-based clustering",
+        "Dimensionality reduction (PCA, t-SNE, UMAP)",
+        "Model diagnostics (bias-variance, learning curves, calibration)",
+        "Cross-validation, hyperparameter tuning & ensembles"
+      ],
+      "Deep learning & GenAI": [
+        "Neural network fundamentals",
+        "Backpropagation & gradient descent",
+        "Activation functions & regularization",
+        "CNN architectures (for vision)",
+        "RNN / LSTM / GRU (for sequences)",
+        "Tokenization (BPE, SentencePiece)",
+        "LLM pretraining objectives (MLM, CLM)",
+        "Fine-tuning & LoRA / QLoRA",
+        "Embeddings & representation learning",
+        "Inference optimization (quantization, distillation, pruning)",
+        "Evaluation (perplexity, BLEU, ROUGE, human eval)",
+        "Hallucination detection & mitigation",
+        "Guardrails & content filtering",
+        "LLM routing & model selection",
+        "Reasoning models (o1-style)",
+        "Attention & transformer architecture",
+        "Alignment (RLHF, DPO, constitutional)",
+        "Prompt engineering & structured outputs",
+        "NLP & computer vision fundamentals",
+        "Multimodal & small language models"
+      ],
+      "RAG (retrieval-augmented generation)": [
+        "RAG architecture overview (naive, advanced, modular)",
+        "Agentic RAG & graph RAG",
+        "Document ingestion pipeline design",
+        "Chunking strategies (fixed, recursive, semantic, agentic)",
+        "Embedding model selection",
+        "Vector store selection & indexing (flat, IVF, HNSW)",
+        "Hybrid search (dense + sparse, BM25 + embedding)",
+        "Query transformation (HyDE, multi-query, step-back)",
+        "Reranking (cross-encoder, Cohere, ColBERT)",
+        "RAG evaluation (RAGAS — context relevance, faithfulness)",
+        "RAG vs fine-tuning decision framework",
+        "RAG refresh & staleness management",
+        "Citation, compression & source attribution",
+        "Multi-modal RAG & production monitoring"
+      ],
+      "Agentic AI — single agent": [
+        "Agent anatomy (perception → reasoning → action)",
+        "ReAct pattern",
+        "Plan-and-execute pattern",
+        "Reflection & self-critique",
+        "Tool use & function calling",
+        "Agent memory (conversation, episodic, semantic, procedural)",
+        "Context window management & summarization",
+        "Agent personas & system prompts",
+        "Guardrails & safety layers",
+        "Agent evaluation & benchmarking",
+        "Debugging & tracing agent behavior",
+        "Agent observability (LangSmith, Braintrust, Arize)"
+      ],
+      "Multi-agent orchestration": [
+        "Sequential (pipeline) pattern",
+        "Parallel (fan-out/fan-in) pattern",
+        "Hierarchical (supervisor → workers) pattern",
+        "Peer-to-peer (swarm) pattern",
+        "Event-driven handoff pattern",
+        "Consensus & voting pattern",
+        "Router/dispatcher pattern",
+        "Conflict resolution between agents",
+        "Error propagation & recovery",
+        "Deadlock & infinite loop prevention",
+        "Shared state & inter-agent communication"
+      ],
+      "Agent team design": [
+        "When single vs multi-agent (tool-coordination tradeoff)",
+        "Capability saturation & diminishing returns",
+        "Topology-dependent error amplification",
+        "Agent role definition & specialization",
+        "Agent team sizing (Google scaling framework)",
+        "Vertical teams (manager + workers)",
+        "Horizontal teams (peer collaborators)",
+        "Agent team design philosophy (org-mirroring vs task-first vs hybrid)"
+      ],
+      "Human-in-the-loop & escalation": [
+        "Escalation level design (AI → AI → human)",
+        "Confidence threshold calibration",
+        "Graceful degradation patterns",
+        "Human approval gates (blocking vs async)",
+        "Active learning from human corrections",
+        "EU AI Act Article 14 requirements",
+        "Trust calibration & audit trail design"
+      ],
+      "Self-healing AI workflows": [
+        "Self-healing: detect → diagnose → repair → verify",
+        "Error detection patterns (validation, assertion agents)",
+        "Automatic retry with modified strategy",
+        "Reviewer/verifier agent patterns",
+        "Feedback loop design (outcome → adjust)",
+        "Chaos engineering for AI workflows",
+        "Fallback chains & circuit breaker pattern"
+      ],
+      "Cost optimization & model selection": [
+        "Model tiering strategy (frontier/mid/small)",
+        "LLM vs non-LLM decision framework",
+        "Token cost tracking & budgeting",
+        "Prompt optimization for cost",
+        "Model routing (cheapest that meets quality)",
+        "Local hosting vs API call decision matrix",
+        "Local model setup (Ollama, vLLM, llama.cpp)",
+        "Quantization tradeoffs (GGUF, GPTQ, AWQ)",
+        "GPU vs CPU vs NPU for inference",
+        "Hybrid architecture (local + API)",
+        "FinOps for LLM spend",
+        "Caching & batching strategies",
+        "LP, IP & constraint optimization",
+        "Metaheuristics & simulation (genetic, Monte Carlo)"
+      ],
+      "Frameworks & protocols": [
+        "MCP (Model Context Protocol) — architecture & design",
+        "Framework selection criteria",
+        "Python agent frameworks (LangGraph, CrewAI, AutoGen)",
+        "Platform SDKs (OpenAI, Claude, Google ADK)",
+        "Protocols (MCP, A2A, Composio) & interoperability"
+      ],
+      "Reinforcement learning": [
+        "RL for recommendation & pricing",
+        "RL fundamentals (MDP, Q-learning, policy gradient)",
+        "Multi-armed & contextual bandits",
+        "RL engineering (reward shaping, offline RL, safety)"
+      ],
+      "Optimization & search": [
+        "Mathematical optimization",
+        "Linear/integer programming",
+        "Constraint optimization",
+        "Genetic algorithms",
+        "Simulation & Monte Carlo methods"
+      ],
+      "Responsible AI": [
+        "AI ethics & fairness",
+        "Explainability (SHAP, LIME, counterfactuals)",
+        "Bias detection & mitigation",
+        "Fairness metrics (demographic parity, equalized odds)",
+        "EU AI Act compliance",
+        "Responsible GenAI (hallucination, guardrails)",
+        "AI safety & alignment basics",
+        "AI governance & model risk management"
+      ],
+      "Transfer & federated learning": [
+        "Transfer learning & knowledge distillation",
+        "Federated learning & model compression"
+      ]
+    }
+  },
+  "Human": {
+    "desc": "Understand people & orgs",
+    "color": "#7F8C8D",
+    "icon": "☉",
+    "disciplines": {
+      "Behavioral science — theoretical foundations": [
+        "Dual process theory (System 1/2 — Kahneman)",
+        "Bounded rationality (Simon)",
+        "Prospect theory (Kahneman & Tversky)",
+        "Nudge theory (Thaler & Sunstein)",
+        "Self-determination theory (Deci & Ryan)",
+        "Social cognitive theory (Bandura)",
+        "Elaboration likelihood model",
+        "The bias bias critique (Gigerenzer)",
+        "Behavior models (Fogg, COM-B, TRA/TPB)",
+        "Regulatory focus & construal level theory"
+      ],
+      "Cognitive biases & effects — universal taxonomy": [
+        "Judgment: anchoring, availability, representativeness, base rate neglect",
+        "Judgment: conjunction fallacy, gambler's fallacy, overconfidence",
+        "Judgment: Dunning-Kruger, hindsight bias, hot-hand fallacy",
+        "Valuation: loss aversion, endowment effect, status quo bias",
+        "Valuation: sunk cost, mental accounting, relative thinking",
+        "Valuation: decoy effect, compromise effect, distinction bias",
+        "Time: present bias (hyperbolic discounting), projection bias",
+        "Time: hot-cold empathy gap, ego depletion, procrastination",
+        "Time: commitment devices, temptation bundling, implementation intentions",
+        "Social: social proof, injunctive norms, herding, bandwagon",
+        "Social: authority bias, in-group bias, conformity, reciprocity",
+        "Social: signaling, bystander effect, diffusion of responsibility",
+        "Choice: default effect, framing, order effects (primacy/recency)",
+        "Choice: choice overload, mere exposure, peak-end rule",
+        "Choice: scarcity, IKEA effect, goal gradient, completion bias",
+        "Info: confirmation bias, selective attention, salience, priming",
+        "Info: halo/horn effect, narrative fallacy, curse of knowledge",
+        "Info: fluency heuristic, ambiguity aversion, naive diversification",
+        "Identity: self-serving bias, cognitive dissonance, moral licensing",
+        "Identity: fresh start effect, identity-based motivation, nostalgia"
+      ],
+      "Assumptions — testing & modeling effects": [
+        "Stating: effect direction, size, boundary conditions, moderators, mediators",
+        "Testing: RCTs (lab & field), A/B for behavioral effects",
+        "Testing: conjoint & choice experiments, revealed vs stated preference",
+        "Testing: IAT, behavioral audit, ecological momentary assessment",
+        "Testing: pre-registration, replication, effect size & power",
+        "Modeling: discrete choice models (logit, probit, mixed)",
+        "Modeling: structural equation modeling (SEM)",
+        "Modeling: latent class analysis & IRT",
+        "Modeling: hierarchical Bayesian models",
+        "Modeling: agent-based modeling of behavioral spread",
+        "Modeling: counterfactual & dose-response"
+      ],
+      "Latent variables & data source hierarchy": [
+        "Latent constructs (risk appetite, time preference, loss sensitivity, etc.)",
+        "Primary sources: surveys, experiments, transactions, clickstream, sensors",
+        "Secondary: derived features, engagement scores, sentiment, propensity",
+        "Tertiary: personas, archetypes, predicted intents, LTV tiers",
+        "Digital file data: app events, web analytics, push data, device metadata",
+        "Universal free sources (Google Trends, World Bank, FRED, Census, OSM)",
+        "Example schema: Android mobile behavioral dataset"
+      ],
+      "Gamification": [
+        "Frameworks: Octalysis, PBL, Hook model, SDT applied, Flow theory",
+        "Player types: Bartle (achiever, explorer, socializer, killer), Hexad",
+        "Mechanics: points, badges, leaderboards, levels, streaks, quests",
+        "Mechanics: unlockables, social features, countdowns, progress bars",
+        "Design: gamification canvas, player journey, reward economy",
+        "Design: difficulty curve, engagement loop (core/meta)",
+        "Measurement: DAU/MAU, retention curves, completion, reward redemption",
+        "Anti-patterns: pay-to-win, overjustification, addiction",
+        "Applied: fintech, employee, learning, health, loyalty, onboarding"
+      ],
+      "People & org analytics": [
+        "HR analytics & modeling",
+        "HR analytics (workforce planning, attrition, DEI)",
+        "Org network analysis & compensation analytics"
+      ],
+      "Business economics": [
+        "Supply & demand modeling",
+        "Elasticity (price, income, cross)",
+        "Market structure (monopoly, oligopoly, etc.)",
+        "Auction theory & mechanism design",
+        "Two-sided markets & platform economics",
+        "Transaction cost economics",
+        "Switching costs, lock-in & bundling",
+        "Information asymmetry (adverse selection, moral hazard, signaling)",
+        "Economies of scale, scope & real options"
+      ],
+      "Negotiation & influence": [
+        "Negotiation frameworks (BATNA, ZOPA, anchoring)",
+        "Influence without authority",
+        "Stakeholder persuasion patterns",
+        "Executive communication & facilitation",
+        "Conflict resolution & cross-cultural communication (SEA)"
+      ],
+      "Decision science": [
+        "Decision science & organizational behavior",
+        "Change psychology & adoption curves"
+      ],
+      "Management fundamentals": [
+        "Transition from IC to manager",
+        "Management operating system (1:1s, team meetings, skip-levels)",
+        "Delegation frameworks (skill-will matrix)",
+        "Feedback delivery (SBI model, radical candor)",
+        "Coaching vs directing vs supporting vs delegating (situational leadership)",
+        "Active listening & empathetic communication",
+        "Building psychological safety",
+        "Managing remote & hybrid teams",
+        "New manager first 90 days playbook",
+        "Time management as a manager (maker vs manager schedule)",
+        "Decision-making frameworks for managers (RACI, DACI)",
+        "Running effective meetings"
+      ],
+      "Managing performance": [
+        "Goal setting frameworks (OKR, SMART, MBO)",
+        "Cascading goals from org to team to individual",
+        "Performance review design & calibration",
+        "Continuous feedback systems",
+        "Managing underperformers (PIP design, coaching plans, tough conversations)",
+        "Identifying & retaining high performers",
+        "Talent assessment (9-box grid, potential vs performance)",
+        "Career development conversations",
+        "Stretch assignments & growth opportunities",
+        "Compensation & promotion advocacy",
+        "Managing out gracefully (when coaching fails)",
+        "Performance metrics for data/AI teams specifically"
+      ],
+      "Manager of managers": [
+        "Transition from manager to manager of managers",
+        "Leading through others (indirect influence)",
+        "Developing first-time managers on your team",
+        "Skip-level meetings (design & cadence)",
+        "Calibrating management quality across your reports",
+        "Span of control optimization",
+        "Organizational design (team topology, Conway's law)",
+        "When to split teams vs keep unified",
+        "Managing senior ICs alongside managers",
+        "Balancing strategic work vs firefighting",
+        "Succession planning & bench strength"
+      ],
+      "Senior leadership & executive presence": [
+        "Executive communication (up, across, down)",
+        "Board & C-suite presentation skills",
+        "Strategic thinking & synthesis",
+        "Vision setting & storytelling",
+        "Executive decision-making under uncertainty",
+        "Managing executive stakeholders",
+        "Building executive relationships (peer network)",
+        "Personal brand as a senior leader",
+        "Thought leadership positioning",
+        "Leading through ambiguity",
+        "Crisis leadership & communication",
+        "Executive coaching (receiving & giving)"
+      ],
+      "Cross-functional & matrix leadership": [
+        "Cross-functional collaboration frameworks",
+        "Matrix organization navigation (dotted vs solid lines)",
+        "Influence without authority",
+        "Building alliances across functions",
+        "RACI/DACI for cross-functional projects",
+        "Resolving cross-functional conflicts",
+        "Stakeholder mapping & management",
+        "Shared KPIs & joint accountability",
+        "Embedding data/AI into non-data teams",
+        "Working with product, engineering, business (tri-force)",
+        "Managing up (aligning your agenda with leadership)"
+      ],
+      "Organizational politics & navigation": [
+        "Reading organizational power dynamics",
+        "Mapping formal vs informal influence networks",
+        "Building political capital",
+        "Navigating competing agendas",
+        "Managing up strategically",
+        "Handling credit-taking & blame-shifting",
+        "When to fight vs when to concede",
+        "Building sponsors (not just mentors)",
+        "Surviving reorgs & leadership changes",
+        "Managing perception & visibility",
+        "Dealing with passive-aggressive colleagues",
+        "Escalation strategy (when & how)"
+      ],
+      "Team culture & branding": [
+        "Defining team values & operating principles",
+        "Team rituals & traditions",
+        "Onboarding new team members (culture transfer)",
+        "Building a learning culture",
+        "Psychological safety practices",
+        "Team branding internally (making your team known)",
+        "Showcasing team impact to the organization",
+        "Internal newsletters & demo days",
+        "Community of practice design",
+        "Knowledge sharing mechanisms",
+        "Celebrating wins & failures",
+        "Culture repair after attrition or conflict"
+      ],
+      "Interpersonal skills development": [
+        "Self-awareness (Johari window, 360 feedback)",
+        "Emotional intelligence (Goleman framework)",
+        "Empathy in professional contexts",
+        "Difficult conversations (crucial conversations framework)",
+        "Giving & receiving feedback gracefully",
+        "Managing up communication styles",
+        "Cross-cultural interpersonal dynamics (SEA context)",
+        "Managing energy & emotional labor",
+        "Handling imposter syndrome",
+        "Personal resilience & recovery from setbacks",
+        "Trust building & assertiveness"
+      ]
+    }
+  },
+  "Govern": {
+    "desc": "Ensure trust & compliance",
+    "color": "#8E44AD",
+    "icon": "⊞",
+    "disciplines": {
+      "Data governance frameworks": [
+        "Data stewardship model design",
+        "Data quality rules & profiling",
+        "Data issue resolution workflows",
+        "Data catalog implementation",
+        "Governance council operations",
+        "Policy lifecycle management",
+        "Governance metrics & KPIs",
+        "Governance frameworks (DAMA-DMBOK, DCAM)",
+        "Catalog, glossary & lineage"
+      ],
+      "Data privacy & compliance": [
+        "Cross-border data transfer (SCCs, BCRs, APEC CBPR)",
+        "Privacy regulations (GDPR, PDPA, CCPA)",
+        "Data classification, retention & access control",
+        "Consent management & data sharing agreements",
+        "Data sovereignty & ethics in SEA"
+      ],
+      "AI governance": [
+        "AI risk taxonomy & use case classification",
+        "Model inventory & registry",
+        "Model validation framework",
+        "Model performance monitoring",
+        "Third-party AI vendor assessment",
+        "Generative AI usage policies",
+        "IP & copyright in AI outputs",
+        "Singapore Model AI Governance Framework",
+        "EU AI Act compliance",
+        "Bias testing & explainability requirements",
+        "Shadow AI governance & incident response",
+        "Singapore AI governance (MAS FEAT, AI Verify)"
+      ],
+      "Privacy-enhancing technologies": [
+        "Anonymization & pseudonymization",
+        "PETs (differential privacy, homomorphic encryption, synthetic data)",
+        "Data clean rooms & federated learning (governance)"
+      ]
+    }
+  },
+  "Operate": {
+    "desc": "Run the business of you",
+    "color": "#2C3E50",
+    "icon": "⌘",
+    "disciplines": {
+      "Solo business operations": [
+        "Fractional/consulting business model design",
+        "Pricing strategy (hourly vs retainer vs value-based)",
+        "Pipeline & lead generation",
+        "Proposal & SOW writing",
+        "Contract & NDA essentials",
+        "Invoicing & cash flow management",
+        "Business entity setup (sole prop vs Pte Ltd, ACRA)",
+        "GST registration & thresholds",
+        "Accounting & bookkeeping basics",
+        "Financial forecasting for solo business",
+        "Revenue diversification (retainer + project + product + passive)",
+        "Intellectual property protection",
+        "Professional indemnity insurance",
+        "Client onboarding & offboarding",
+        "Testimonial & case study development",
+        "Portfolio & credentials design",
+        "Burnout prevention & energy management",
+        "Subcontractor & conflict management"
+      ],
+      "Personal finance for consultants": [
+        "Singapore tax optimization (self-employed)",
+        "CPF optimization strategies",
+        "Insurance needs for solo consultants",
+        "Retirement planning without employer",
+        "Cash management (emergency fund, currency, irregular income)"
+      ],
+      "Content & thought leadership": [
+        "Content strategy for consultants",
+        "Blog/SEO content pipeline",
+        "Content repurposing workflow",
+        "Building in public strategy",
+        "Social & newsletter content systems (LinkedIn, newsletter)",
+        "Speaking, conferences & podcast strategy",
+        "Frameworks-as-content & case study writing"
+      ],
+      "Productivity systems": [
+        "Notion for consultants (databases, templates)",
+        "Notion automation & API",
+        "Obsidian (PKM, graph view, plugins, Zettelkasten)",
+        "Calendar & time-blocking systems",
+        "Task management frameworks (GTD, Eisenhower, PARA)",
+        "Messaging platforms (WhatsApp Business, Telegram bots)",
+        "Second brain (PKM, notes-to-content, email management)"
+      ],
+      "AI-augmented workflow": [
+        "MCP — server setup, tool design, integration",
+        "MCP — security, composability, enterprise access",
+        "MCP vs function calling vs plugins (when to use)",
+        "Claude Projects & custom instructions",
+        "AI coding assistants (Claude Code, Cursor, Copilot)",
+        "n8n / Make / Zapier workflow automation",
+        "Personal AI agent design",
+        "Prompt libraries & management",
+        "Local LLM setup & use cases",
+        "AI writing, research & voice workflows"
+      ],
+      "Solo software product development": [
+        "Problem validation (interviews + landing page)",
+        "Market sizing for micro-SaaS",
+        "MVP scoping (critical 20% of features)",
+        "Build vs buy vs assemble (API-first)",
+        "SaaS boilerplate selection",
+        "Solo tech stack (Next.js, Supabase, Stripe, Vercel)",
+        "$0 infrastructure strategy",
+        "Security essentials (OWASP, secrets)",
+        "Scaling 0 → 1000 users",
+        "Product-led growth for solo products",
+        "Launch strategy (PH, HN, Reddit, IH, X)",
+        "Build-in-public as marketing",
+        "SEO for SaaS (programmatic)",
+        "Revenue milestones playbooks ($100→$1K→$10K MRR)",
+        "Productizing consulting IP into software",
+        "Dashboard/API/audit tool as product",
+        "White-label analytics products",
+        "AI-assisted development (Cursor, Claude Code, Bolt, v0)",
+        "Solo DevOps (CI/CD, feature flags, testing)"
+      ]
+    }
+  }
+}
